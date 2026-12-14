@@ -43,6 +43,12 @@ nav .links a:hover{opacity:1;text-decoration:underline}
 :root[data-theme=light] .tog .moon{display:none}
 @media(max-width:440px){.logo{font-size:20px}nav .btn.r{display:none}}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:4px;font:700 19px/1 "Barlow Condensed",sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;white-space:nowrap}
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;gap:8px;padding:9px 11px calc(9px + env(safe-area-inset-bottom));background:rgba(12,28,48,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-top:1px solid rgba(255,255,255,.12);box-shadow:0 -6px 20px rgba(0,0,0,.28)}
+.callbar a{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;border-radius:6px;font:800 19px/1 "Barlow Condensed",sans-serif;letter-spacing:.4px;text-decoration:none}
+.callbar .cb-call{background:var(--red);color:#fff}
+.callbar .cb-text{background:#fff;color:#14263a}
+.callbar svg{width:19px;height:19px;flex:none}
+@media(max-width:640px){.callbar{display:flex}body{padding-bottom:78px}}
 .btn.w{background:var(--red);color:#fff}
 .btn.w:hover{background:var(--red2)}
 .btn.o{border-color:var(--ink);color:var(--ink);background:transparent}
@@ -315,6 +321,10 @@ details>p{display:block}
   <div>Call or text (239) 306-4866<br>services@viamaxlogistics.com<br>Book 24/7, by appointment</div>
   <div>USDOT 4466347<br>MC-1762104</div>
 </div></footer>
+<div class="callbar" aria-label="Quick contact">
+  <a class="cb-call" href="tel:+12393064866"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.4 0 .7-.2 1l-2.2 2.2z"/></svg>Call</a>
+  <a class="cb-text" href="sms:+12393064866"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 4h16c.6 0 1 .4 1 1v11c0 .6-.4 1-1 1H8l-4 4V5c0-.6.4-1 1-1z"/></svg>Text</a>
+</div>
 
 <script>
 {
